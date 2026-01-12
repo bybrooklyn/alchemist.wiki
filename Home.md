@@ -67,7 +67,7 @@ Modern video codecs like AV1 and HEVC can reduce file sizes by 30-70% compared t
 
 ```
 ┌─────────────┐     ┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│   SCAN      │───▶│   ANALYZE   │────▶│   DECIDE    │────▶│   ENCODE    │
+│   SCAN      │-───>│   ANALYZE   │────>│   DECIDE    │────>│   ENCODE    │
 │             │     │             │     │             │     │             │
 │ Find video  │     │ FFprobe     │     │ Worth it?   │     │ FFmpeg      │
 │ files       │     │ metadata    │     │ BPP check   │     │ GPU/CPU     │
